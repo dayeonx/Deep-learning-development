@@ -1,0 +1,13 @@
+# Data and model checkpoints are internal research resources (see README, Data Availability)
+data/
+*.ckpt
+lightning_logs/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
